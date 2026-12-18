@@ -1,0 +1,21 @@
+# This project only ships the skill, its docs and synthetic tests.
+# Keep local food diaries, exports, credentials and generated reports out of Git.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/skills/
+!/skills/meal-planner/
+!/skills/meal-planner/SKILL.md
+!/skills/meal-planner/LICENSE.txt
+!/skills/meal-planner/agents/
+!/skills/meal-planner/agents/openai.yaml
+!/skills/meal-planner/references/
+!/skills/meal-planner/references/activity.md
+!/skills/meal-planner/references/health.md
+!/skills/meal-planner/references/menu-math.md
+!/skills/meal-planner/scripts/
+!/skills/meal-planner/scripts/apple_activity.py
+!/skills/meal-planner/scripts/daily_activity.py
+!/tests/
+!/tests/test_imports.py

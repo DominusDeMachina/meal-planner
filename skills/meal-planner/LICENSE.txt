@@ -1,0 +1,21 @@
+Meal Planner — Free Use License
+
+Copyright (c) 2026 DominusDeMachina
+
+Anyone may download, install and use this skill and its accompanying files
+free of charge, for personal or professional purposes. You may make copies
+needed for your own installation, operation and backups.
+
+You may share links to the official repository and its releases.
+https://github.com/DominusDeMachina/meal-planner
+
+This permission grants no additional right to redistribute, republish,
+sublicense or sell copies of this skill or its components. All rights not
+expressly granted are reserved. Nothing here limits rights independently
+available under applicable law or the terms of service of GitHub.
+
+This license does not restrict your use or sharing of meal plans, recipes or
+shopping lists you generate, provided they do not reproduce the skill itself.
+
+The skill is provided as is, without warranties of any kind, to the extent
+permitted by applicable law. Review the output before using it.
