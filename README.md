@@ -2,7 +2,7 @@
 
 A free [Agent Skill](https://agentskills.io/) that builds a menu around how much you want to eat at once, what you can buy locally and how much time you have to cook. The instructions are in English. The conversation, recipes and shopping list follow your language.
 
-[Download the latest skill ZIP](https://github.com/DominusDeMachina/meal-planner/releases/latest/download/meal-planner.zip) · [Read the instructions](skills/meal-planner/SKILL.md) · [Free use terms](LICENSE)
+[Download the latest skill ZIP](https://github.com/DominusDeMachina/meal-planner/releases/latest/download/meal-planner.zip) · [View on skills.sh](https://www.skills.sh/dominusdemachina/meal-planner/meal-planner) · [Read the instructions](skills/meal-planner/SKILL.md) · [Free use terms](LICENSE)
 
 ## Try it
 
@@ -27,13 +27,21 @@ You need an assistant that supports Agent Skills. This repository provides the s
 
 ### Install directly from this GitHub repository
 
-If you use Node.js and the [skills CLI](https://skills.sh/docs/cli), run this command in a POSIX shell in your project and choose your assistant when prompted.
+If you use Node.js and the [skills CLI](https://skills.sh/docs/cli), choose one of the following options in your project. Both install the same skill directly from GitHub without requiring a directory search.
+
+**Standard installation.** The CLI normally sends an [installation event](https://www.skills.sh/privacy) to skills.sh. This helps the directory discover and rank skills.
+
+```sh
+npx skills add DominusDeMachina/meal-planner --skill meal-planner
+```
+
+**Without CLI telemetry.** In a POSIX shell, run the following command instead. The CLI also skips its [online security audit requests](https://github.com/vercel-labs/skills/blob/main/docs/troubleshooting.md#telemetry) in this mode.
 
 ```sh
 DISABLE_TELEMETRY=1 npx skills add DominusDeMachina/meal-planner --skill meal-planner
 ```
 
-This command opts out of CLI telemetry. The manual ZIP installation requires no CLI.
+Choose your assistant when prompted. The manual ZIP installation requires no CLI.
 
 ## Optional activity data and privacy
 
