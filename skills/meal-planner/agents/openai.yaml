@@ -1,3 +1,4 @@
 interface:
   display_name: "Personal Meal Planner"
-  short_description: "Plan meals around activity, health and appetite"
+  short_description: "Find recipes and plan meals with photos and shopping lists"
+  default_prompt: "Use $meal-planner to plan a week of meals around my routine, portions and local ingredients."

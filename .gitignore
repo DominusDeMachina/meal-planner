@@ -14,8 +14,14 @@
 !/skills/meal-planner/references/activity.md
 !/skills/meal-planner/references/health.md
 !/skills/meal-planner/references/menu-math.md
+!/skills/meal-planner/references/recipe-search.md
+!/skills/meal-planner/references/menu-delivery.md
 !/skills/meal-planner/scripts/
 !/skills/meal-planner/scripts/apple_activity.py
 !/skills/meal-planner/scripts/daily_activity.py
+!/skills/meal-planner/scripts/recipe_source.py
+!/skills/meal-planner/scripts/check_recipe_pdf.py
 !/tests/
 !/tests/test_imports.py
+!/tests/test_recipe_source.py
+!/tests/test_recipe_pdf.py
